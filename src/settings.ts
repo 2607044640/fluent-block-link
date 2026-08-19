@@ -30,10 +30,6 @@ export class FluentBlockLinkSettingTab extends PluginSettingTab {
 		containerEl.empty();
 
 		new Setting(containerEl)
-			.setName("Fluent Block Link Settings")
-			.setHeading();
-
-		new Setting(containerEl)
 			.setName("Default link format")
 			.setDesc("Choose the markdown link style copied to clipboard")
 			.addDropdown((dropdown) => {

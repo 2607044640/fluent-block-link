@@ -1,6 +1,6 @@
 {
   "name": "fluent-block-link",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Quickly copy clickable block reference links for selected text or current line to clipboard with customizable aliases.",
   "main": "main.js",
   "scripts": {
@@ -18,7 +18,6 @@
   "license": "MIT",
   "devDependencies": {
     "@types/node": "^20.11.0",
-    "builtin-modules": "^3.3.0",
     "esbuild": "^0.20.0",
     "obsidian": "latest",
     "typescript": "5.3.3"

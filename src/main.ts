@@ -18,7 +18,7 @@ export default class FluentBlockLinkPlugin extends Plugin {
 
 		// Main command: Copy link based on user settings (default: with alias)
 		this.addCommand({
-			id: "copy-block-link",
+			id: "copy-reference",
 			name: "Copy block reference link",
 			editorCallback: async (editor: Editor, view: MarkdownView) => {
 				await this.processBlockLink(editor, view, this.settings.linkFormat);
@@ -27,7 +27,7 @@ export default class FluentBlockLinkPlugin extends Plugin {
 
 		// Secondary command: Copy raw link without alias
 		this.addCommand({
-			id: "copy-raw-block-link",
+			id: "copy-raw-reference",
 			name: "Copy raw block link (without alias)",
 			editorCallback: async (editor: Editor, view: MarkdownView) => {
 				await this.processBlockLink(editor, view, "wikilink-raw");
@@ -36,7 +36,7 @@ export default class FluentBlockLinkPlugin extends Plugin {
 
 		// Secondary command: Copy embed link ![[...]]
 		this.addCommand({
-			id: "copy-embed-block-link",
+			id: "copy-embed",
 			name: "Copy block embed link",
 			editorCallback: async (editor: Editor, view: MarkdownView) => {
 				await this.processBlockLink(editor, view, "embed");
@@ -45,7 +45,8 @@ export default class FluentBlockLinkPlugin extends Plugin {
 	}
 
 	async loadSettings(): Promise<void> {
-		this.settings = Object.assign({}, DEFAULT_SETTINGS, await this.loadData());
+		const loadedData = (await this.loadData()) as Partial<FluentBlockLinkSettings> | null;
+		this.settings = Object.assign({}, DEFAULT_SETTINGS, loadedData ?? {});
 	}
 
 	async saveSettings(): Promise<void> {

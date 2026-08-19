@@ -1,6 +1,6 @@
 import esbuild from "esbuild";
 import process from "process";
-import builtins from "builtin-modules";
+import { builtinModules } from "node:module";
 import fs from "fs";
 
 const banner = `/*
@@ -26,6 +26,11 @@ const copyCssPlugin = {
 	},
 };
 
+const nodeBuiltins = [
+	...builtinModules,
+	...builtinModules.map((m) => `node:${m}`),
+];
+
 const context = await esbuild.context({
 	banner: {
 		js: banner,
@@ -46,7 +51,7 @@ const context = await esbuild.context({
 		"@lezer/common",
 		"@lezer/highlight",
 		"@lezer/lr",
-		...builtins,
+		...nodeBuiltins,
 	],
 	format: "cjs",
 	target: "es2018",

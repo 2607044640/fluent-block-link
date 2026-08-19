@@ -1,4 +1,4 @@
-# Fluent Block Link for Obsidian
+# Fluent Block Link
 
 **Fluent Block Link** is a lightweight, lightning-fast Obsidian plugin that allows you to instantly generate and copy clickable block reference links for any selected text or current line to your clipboard.
 
