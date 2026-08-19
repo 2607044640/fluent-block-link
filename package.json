@@ -1,5 +1,5 @@
 {
-  "name": "copy-block-link",
+  "name": "fluent-block-link",
   "version": "1.0.0",
   "description": "Quickly copy clickable block reference links for selected text or current line to clipboard with customizable aliases.",
   "main": "main.js",

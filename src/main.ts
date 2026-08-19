@@ -1,20 +1,20 @@
 import { Plugin, MarkdownView, Editor, Notice, TFile } from "obsidian";
 import {
-	CopyBlockLinkSettings,
+	FluentBlockLinkSettings,
 	DEFAULT_SETTINGS,
-	CopyBlockLinkSettingTab,
+	FluentBlockLinkSettingTab,
 	LinkFormat,
 } from "./settings";
 import { generateBlockId, sanitizeAliasText, BLOCK_ID_REGEX } from "./utils";
 
-export default class CopyBlockLinkPlugin extends Plugin {
-	settings: CopyBlockLinkSettings = DEFAULT_SETTINGS;
+export default class FluentBlockLinkPlugin extends Plugin {
+	settings: FluentBlockLinkSettings = DEFAULT_SETTINGS;
 
 	async onload(): Promise<void> {
 		await this.loadSettings();
 
 		// Synchronous settings tab registration at the top of onload
-		this.addSettingTab(new CopyBlockLinkSettingTab(this.app, this));
+		this.addSettingTab(new FluentBlockLinkSettingTab(this.app, this));
 
 		// Main command: Copy link based on user settings (default: with alias)
 		this.addCommand({
@@ -125,7 +125,7 @@ export default class CopyBlockLinkPlugin extends Plugin {
 				new Notice(`📋 Copied block link: ${link}`, 4000);
 			}
 		} catch (error) {
-			console.error("[CopyBlockLink] Failed to write to clipboard:", error);
+			console.error("[FluentBlockLink] Failed to write to clipboard:", error);
 			new Notice("❌ Failed to copy to clipboard");
 		}
 	}

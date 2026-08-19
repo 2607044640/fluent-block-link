@@ -1,6 +1,6 @@
-# Copy Block Link for Obsidian
+# Fluent Block Link for Obsidian
 
-**Copy Block Link** is a lightweight, lightning-fast Obsidian plugin that allows you to instantly generate and copy clickable block reference links for any selected text or current line to your clipboard.
+**Fluent Block Link** is a lightweight, lightning-fast Obsidian plugin that allows you to instantly generate and copy clickable block reference links for any selected text or current line to your clipboard.
 
 Paste the generated link anywhere across your vault — in other notes, canvas, tables, or task lists — and click to jump directly to the exact sentence or paragraph.
 
@@ -25,7 +25,7 @@ Paste the generated link anywhere across your vault — in other notes, canvas, 
 
 1. Open any note in Obsidian.
 2. Select any text (or just place your cursor anywhere on a line).
-3. Trigger the command **`Copy Block Link: Copy block reference link`** (or press your custom hotkey).
+3. Trigger the command **`Fluent Block Link: Copy block reference link`** (or press your custom hotkey).
 4. Paste (`Ctrl + V` / `Cmd + V`) anywhere in your vault.
 5. Click the link to jump directly to the referenced sentence or block!
 
@@ -39,7 +39,7 @@ Paste the generated link anywhere across your vault — in other notes, canvas, 
 | **`Copy raw block link (without alias)`** | Copies raw wikilink | `[[My Note#^abc123]]` |
 | **`Copy block embed link`** | Copies block embed | `![[My Note#^abc123]]` |
 
-*Tip: Go to **Settings → Hotkeys** and search for `Copy Block Link` to bind a hotkey (e.g. `Alt + C` or `Ctrl + Shift + C`).*
+*Tip: Go to **Settings → Hotkeys** and search for `Fluent Block Link` to bind a hotkey (e.g. `Alt + C` or `Ctrl + Shift + C`).*
 
 ---
 
@@ -56,7 +56,7 @@ Paste the generated link anywhere across your vault — in other notes, canvas, 
 ### From Obsidian Community Plugins
 1. Open **Settings → Community plugins**.
 2. Turn off **Restricted mode**.
-3. Click **Browse** and search for **`Copy Block Link`**.
+3. Click **Browse** and search for **`Fluent Block Link`**.
 4. Click **Install**, then **Enable**.
 
 ---

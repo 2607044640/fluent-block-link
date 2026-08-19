@@ -1,6 +1,6 @@
 {
-  "id": "copy-block-link",
-  "name": "Copy Block Link",
+  "id": "fluent-block-link",
+  "name": "Fluent Block Link",
   "version": "1.0.0",
   "minAppVersion": "1.7.0",
   "description": "Quickly copy clickable block reference links for selected text or current line to clipboard with customizable aliases.",

@@ -1,26 +1,26 @@
 import { App, PluginSettingTab, Setting } from "obsidian";
-import type CopyBlockLinkPlugin from "./main";
+import type FluentBlockLinkPlugin from "./main";
 
 export type LinkFormat = "wikilink-with-alias" | "wikilink-raw" | "embed";
 
-export interface CopyBlockLinkSettings {
+export interface FluentBlockLinkSettings {
 	linkFormat: LinkFormat;
 	blockIdLength: number;
 	cleanAliasText: boolean;
 	showNotice: boolean;
 }
 
-export const DEFAULT_SETTINGS: CopyBlockLinkSettings = {
+export const DEFAULT_SETTINGS: FluentBlockLinkSettings = {
 	linkFormat: "wikilink-with-alias",
 	blockIdLength: 6,
 	cleanAliasText: true,
 	showNotice: true,
 };
 
-export class CopyBlockLinkSettingTab extends PluginSettingTab {
-	plugin: CopyBlockLinkPlugin;
+export class FluentBlockLinkSettingTab extends PluginSettingTab {
+	plugin: FluentBlockLinkPlugin;
 
-	constructor(app: App, plugin: CopyBlockLinkPlugin) {
+	constructor(app: App, plugin: FluentBlockLinkPlugin) {
 		super(app, plugin);
 		this.plugin = plugin;
 	}
@@ -30,7 +30,7 @@ export class CopyBlockLinkSettingTab extends PluginSettingTab {
 		containerEl.empty();
 
 		new Setting(containerEl)
-			.setName("Copy Block Link Settings")
+			.setName("Fluent Block Link Settings")
 			.setHeading();
 
 		new Setting(containerEl)
