@@ -1,0 +1,10 @@
+{
+  "id": "copy-block-link",
+  "name": "Copy Block Link",
+  "version": "1.0.0",
+  "minAppVersion": "1.7.0",
+  "description": "Quickly copy clickable block reference links for selected text or current line to clipboard with customizable aliases.",
+  "author": "Jeff1024",
+  "authorUrl": "https://github.com/2607044640",
+  "isDesktopOnly": false
+}

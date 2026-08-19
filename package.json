@@ -1,0 +1,26 @@
+{
+  "name": "copy-block-link",
+  "version": "1.0.0",
+  "description": "Quickly copy clickable block reference links for selected text or current line to clipboard with customizable aliases.",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "node esbuild.config.mjs production"
+  },
+  "keywords": [
+    "obsidian",
+    "obsidian-plugin",
+    "block-reference",
+    "links",
+    "clipboard"
+  ],
+  "author": "Jeff1024",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "builtin-modules": "^3.3.0",
+    "esbuild": "^0.20.0",
+    "obsidian": "latest",
+    "typescript": "5.3.3"
+  }
+}
